@@ -67,6 +67,8 @@ var OF = {"tarifas": ["Compara tarifas de luz", "El precio del kWh cambia mucho 
     document.querySelectorAll('.pp').forEach(function (el) { el.textContent = fmt(z[2]); });
     document.querySelectorAll('.psrc').forEach(function (el) { el.textContent = z[4]; });
     document.querySelectorAll('.pn').forEach(function (el) { el.textContent = z[0]; });
+    document.querySelectorAll('.pns').forEach(function (el) { el.textContent = pk === 'us' ? 'EE. UU.' : z[0]; });
+    document.querySelectorAll('#pais option').forEach(function (o) { if (o.value === pk) o.setAttribute('selected', ''); else o.removeAttribute('selected'); });
     document.querySelectorAll('.pu').forEach(function (el) { el.textContent = sym(); });
     var nt = $('paisnota'); if (nt) nt.hidden = pk === 'es';
     if (typeof run === 'function') run();
