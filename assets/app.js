@@ -101,7 +101,7 @@ var OF = {"tarifas": ["Compara tarifas de luz", "El precio del kWh cambia mucho 
       var h3 = document.createElement('h3'); h3.textContent = b[0];
       var p = document.createElement('p'); p.textContent = o.x || b[1];
       var a = document.createElement('a'); a.textContent = b[2] + ' →';
-      if (u) { a.href = u; a.target = '_blank'; a.rel = 'sponsored noopener'; } else { a.href = '#consejos'; a.textContent = 'Ver cómo ahorrar ↓'; }
+      if (u) { a.href = u; a.target = '_blank'; a.rel = 'sponsored noopener'; if ($('ah-disc')) $('ah-disc').hidden = false; } else { a.href = '#consejos'; a.textContent = 'Ver cómo ahorrar ↓'; }
       el.appendChild(h3); el.appendChild(p); el.appendChild(a); $('ah-cards').appendChild(el);
     });
   }
