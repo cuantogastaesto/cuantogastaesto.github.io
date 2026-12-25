@@ -374,3 +374,5 @@ ul.fuentes b{color:var(--ink,#0f1d16)}
 .gcard span{font-weight:700;color:#0d3a2b}
 .rk td:nth-child(2),.rk th:nth-child(2){text-align:left}
 .guia td a{text-decoration:underline;text-underline-offset:3px}
+.mas h3{font-size:20px;margin:24px 0 6px}
+.mas{padding-top:10px}
