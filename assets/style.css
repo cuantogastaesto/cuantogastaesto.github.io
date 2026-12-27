@@ -349,7 +349,8 @@ footer .logo i{background:#fff;border:0}
 @media (prefers-reduced-motion:reduce){.ic.im img{transition:none}.card:hover .ic.im img{transform:none}}
 .pill a,.nav nav a{white-space:nowrap}
 @media(max-width:1180px){.pill a{padding:8px 11px;font-size:14px}}
-@media(max-width:1040px){.pill a[href="#preguntas"]{display:none}.pill a{padding:8px 9px}}
+@media(max-width:1300px){.pill a[href="#preguntas"]{display:none}}
+@media(max-width:1040px){.pill a{padding:8px 9px}}
 ul.fuentes{margin:14px 0 6px;padding-left:18px;display:grid;gap:8px;font-size:14.5px;color:var(--sub);max-width:80ch}
 ul.fuentes b{color:var(--ink,#0f1d16)}
 .gt{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:10px;font-size:14.5px;color:var(--sub);max-width:80ch}
