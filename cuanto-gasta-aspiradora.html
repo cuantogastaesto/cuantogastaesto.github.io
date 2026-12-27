@@ -12,9 +12,9 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='.5' stop-color='%230d3a2b'/%3E%3Cstop offset='.5' stop-color='%239fd11e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='26' cy='26' r='21' fill='%23c5f135'/%3E%3Ccircle cx='23' cy='23' r='21' fill='%23fff' stroke='%23d5dfd2' stroke-width='1.5'/%3E%3Cpath d='M25.5 8.5 14.5 26h7.5l-2.5 12.5L32.5 20h-7.5z' fill='url(%23g)'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="/assets/style.css?v=2612251310">
+<link rel="stylesheet" href="/assets/style.css?v=2612271506">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5904138987246934" crossorigin="anonymous"></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuánto gasta una aspiradora por hora?", "acceptedAnswer": {"@type": "Answer", "text": "Con una potencia media de 800 W consume 0,80 kWh por hora, unos 0,22 € con la luz a 0,28 €/kWh. Un modelo de 1500 W llegaría a unos 0,42 € por hora."}}, {"@type": "Question", "name": "¿Cuánto gasta una aspiradora al mes?", "acceptedAnswer": {"@type": "Answer", "text": "Usándola 30 minutos al día durante 12 días al mes consume unos 4,8 kWh, que son alrededor de 1,34 € al mes y 16,13 € al año. Cambia los datos de la calculadora para ver tu caso."}}, {"@type": "Question", "name": "¿Qué potencia tiene una aspiradora?", "acceptedAnswer": {"@type": "Answer", "text": "Lo habitual es entre 500 y 1500 W. Mira la etiqueta del aparato o el manual para saber la del tuyo y ponla en la calculadora."}}, {"@type": "Question", "name": "¿Cómo hacer que esta aspiradora gaste menos?", "acceptedAnswer": {"@type": "Answer", "text": "Vacía el depósito o cambia la bolsa a menudo. Usa la potencia media en suelos duros. Limpia el filtro para que no pierda succión."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuánto gasta una aspiradora por hora?", "acceptedAnswer": {"@type": "Answer", "text": "Con una potencia media de 800 W consume 0,80 kWh por hora, unos 0,22 € con la luz a 0,28 €/kWh. Un modelo de 900 W llegaría a unos 0,25 € por hora."}}, {"@type": "Question", "name": "¿Cuánto gasta una aspiradora al mes?", "acceptedAnswer": {"@type": "Answer", "text": "Usándola 30 minutos al día durante 12 días al mes consume unos 4,8 kWh, que son alrededor de 1,34 € al mes y 16,13 € al año. Cambia los datos de la calculadora para ver tu caso."}}, {"@type": "Question", "name": "¿Qué potencia tiene una aspiradora?", "acceptedAnswer": {"@type": "Answer", "text": "Lo habitual es entre 400 y 900 W. Mira la etiqueta del aparato o el manual para saber la del tuyo y ponla en la calculadora."}}, {"@type": "Question", "name": "¿Cómo hacer que esta aspiradora gaste menos?", "acceptedAnswer": {"@type": "Answer", "text": "Vacía el depósito o cambia la bolsa a menudo. Usa la potencia media en suelos duros. Limpia el filtro para que no pierda succión."}}, {"@type": "Question", "name": "¿Cuánto gasta pasar la aspiradora?", "acceptedAnswer": {"@type": "Answer", "text": "Media hora a 800 W cuesta unos 0,11 €. Al mes, pasándola tres veces por semana, alrededor de 1,34 €."}}, {"@type": "Question", "name": "¿Gasta más una aspiradora sin cable?", "acceptedAnswer": {"@type": "Answer", "text": "No: las de batería gastan menos por sesión, solo lo que cuesta recargarlas, que son céntimos."}}]}</script>
 </head>
 <body>
 <header class="top"><div class="nav">
@@ -38,7 +38,7 @@
 <form class="calc" id="calc" data-w="800" data-h="0.5" data-d="12" onsubmit="return false">
 <h2>Calcula lo que gasta el tuyo</h2>
 <div class="f">
-<div><label for="w">Potencia (W)</label><input id="w" type="number" inputmode="decimal" min="1" step="1" value="800"><div class="hint">Habitual: 500–1500 W</div></div>
+<div><label for="w">Potencia (W)</label><input id="w" type="number" inputmode="decimal" min="1" step="1" value="800"><div class="hint">Habitual: 400–900 W</div></div>
 <div><span class="lbl" id="t-l">Tiempo de uso al día</span><div class="hm"><label><input id="h" type="number" inputmode="numeric" min="0" max="24" step="1" value="0" aria-labelledby="t-l h-u"><span id="h-u">h</span></label><label><input id="m" type="number" inputmode="numeric" min="0" max="59" step="1" value="30" aria-labelledby="t-l m-u"><span id="m-u">min</span></label></div></div>
 <div><label for="d">Días de uso al mes</label><input id="d" type="number" inputmode="numeric" min="0" max="31" step="1" value="12"></div>
 <div><label for="p">Precio de la luz (<span class="pu">€</span>/kWh)</label><input id="p" type="number" inputmode="decimal" min="0" step="0.01" value="0.28"></div>
@@ -69,12 +69,16 @@
 <aside class="tips" id="consejos"><h3>Cómo gastar menos</h3><ul><li>Vacía el depósito o cambia la bolsa a menudo.</li><li>Usa la potencia media en suelos duros.</li><li>Limpia el filtro para que no pierda succión.</li></ul></aside>
 </section>
 
-
+<section class="w sec legal mas"><h2>Potencia limitada por ley</h2>
+<h3>El límite de 900 W</h3>
+<p>Desde 2017, la normativa europea no deja vender aspiradoras de más de 900 W. Las actuales limpian igual o mejor que las antiguas de 2.000 W gracias a un mejor diseño, gastando menos.</p>
+<h3>Lo que cuesta pasar la aspiradora</h3>
+<p>Media hora a 800 W son 0,4 kWh: unos 0,11 €. Con la bolsa o el depósito llenos, aspira peor y tardas más.</p></section>
 
 <section class="w sec">
 <h2>Lo que gasta según su potencia</h2>
 <p class="intro">Con 30 minutos de uso al día, 12 días al mes y la luz a <span class="pp">0,28 €</span>/kWh.</p>
-<div class="scroll"><table><thead><tr><th>Potencia</th><th>Por hora</th><th>Al día</th><th>Al mes</th><th>Al año</th></tr></thead><tbody><tr><td>500 W</td><td><span class="mo" data-k="0.500000">0,14 €</span></td><td><span class="mo" data-k="0.250000">0,070 €</span></td><td><span class="mo" data-k="3.000000">0,84 €</span></td><td><span class="mo" data-k="36.000000">10,08 €</span></td></tr><tr class=typ><td>800 W (media)</td><td><span class="mo" data-k="0.800000">0,22 €</span></td><td><span class="mo" data-k="0.400000">0,11 €</span></td><td><span class="mo" data-k="4.800000">1,34 €</span></td><td><span class="mo" data-k="57.600000">16,13 €</span></td></tr><tr><td>1.500 W</td><td><span class="mo" data-k="1.500000">0,42 €</span></td><td><span class="mo" data-k="0.750000">0,21 €</span></td><td><span class="mo" data-k="9.000000">2,52 €</span></td><td><span class="mo" data-k="108.000000">30,24 €</span></td></tr></tbody></table></div>
+<div class="scroll"><table><thead><tr><th>Potencia</th><th>Por hora</th><th>Al día</th><th>Al mes</th><th>Al año</th></tr></thead><tbody><tr><td>400 W</td><td><span class="mo" data-k="0.400000">0,11 €</span></td><td><span class="mo" data-k="0.200000">0,056 €</span></td><td><span class="mo" data-k="2.400000">0,67 €</span></td><td><span class="mo" data-k="28.800000">8,06 €</span></td></tr><tr class=typ><td>800 W (media)</td><td><span class="mo" data-k="0.800000">0,22 €</span></td><td><span class="mo" data-k="0.400000">0,11 €</span></td><td><span class="mo" data-k="4.800000">1,34 €</span></td><td><span class="mo" data-k="57.600000">16,13 €</span></td></tr><tr><td>900 W</td><td><span class="mo" data-k="0.900000">0,25 €</span></td><td><span class="mo" data-k="0.450000">0,13 €</span></td><td><span class="mo" data-k="5.400000">1,51 €</span></td><td><span class="mo" data-k="64.800000">18,14 €</span></td></tr></tbody></table></div>
 </section>
 
 
@@ -88,7 +92,7 @@
 
 <section class="w sec faq">
 <h2>Preguntas frecuentes</h2>
-<details><summary><span>¿Cuánto gasta <span class="nm" data-id="aspiradora" data-f="a">una aspiradora</span> por hora?</span></summary><p>Con una potencia media de 800 W consume 0,80 kWh por hora, unos 0,22 € con la luz a 0,28 €/kWh. Un modelo de 1500 W llegaría a unos 0,42 € por hora.</p></details><details><summary><span>¿Cuánto gasta <span class="nm" data-id="aspiradora" data-f="a">una aspiradora</span> al mes?</span></summary><p>Usándola 30 minutos al día durante 12 días al mes consume unos 4,8 kWh, que son alrededor de 1,34 € al mes y 16,13 € al año. Cambia los datos de la calculadora para ver tu caso.</p></details><details><summary><span>¿Qué potencia tiene <span class="nm" data-id="aspiradora" data-f="a">una aspiradora</span>?</span></summary><p>Lo habitual es entre 500 y 1500 W. Mira la etiqueta del aparato o el manual para saber la del tuyo y ponla en la calculadora.</p></details><details><summary><span>¿Cómo hacer que <span class="nm" data-id="aspiradora" data-f="e">esta aspiradora</span> gaste menos?</span></summary><p>Vacía el depósito o cambia la bolsa a menudo. Usa la potencia media en suelos duros. Limpia el filtro para que no pierda succión.</p></details>
+<details><summary><span>¿Cuánto gasta <span class="nm" data-id="aspiradora" data-f="a">una aspiradora</span> por hora?</span></summary><p>Con una potencia media de 800 W consume 0,80 kWh por hora, unos 0,22 € con la luz a 0,28 €/kWh. Un modelo de 900 W llegaría a unos 0,25 € por hora.</p></details><details><summary><span>¿Cuánto gasta <span class="nm" data-id="aspiradora" data-f="a">una aspiradora</span> al mes?</span></summary><p>Usándola 30 minutos al día durante 12 días al mes consume unos 4,8 kWh, que son alrededor de 1,34 € al mes y 16,13 € al año. Cambia los datos de la calculadora para ver tu caso.</p></details><details><summary><span>¿Qué potencia tiene <span class="nm" data-id="aspiradora" data-f="a">una aspiradora</span>?</span></summary><p>Lo habitual es entre 400 y 900 W. Mira la etiqueta del aparato o el manual para saber la del tuyo y ponla en la calculadora.</p></details><details><summary><span>¿Cómo hacer que <span class="nm" data-id="aspiradora" data-f="e">esta aspiradora</span> gaste menos?</span></summary><p>Vacía el depósito o cambia la bolsa a menudo. Usa la potencia media en suelos duros. Limpia el filtro para que no pierda succión.</p></details><details><summary><span>¿Cuánto gasta pasar la aspiradora?</span></summary><p>Media hora a 800 W cuesta unos 0,11 €. Al mes, pasándola tres veces por semana, alrededor de 1,34 €.</p></details><details><summary><span>¿Gasta más una aspiradora sin cable?</span></summary><p>No: las de batería gastan menos por sesión, solo lo que cuesta recargarlas, que son céntimos.</p></details>
 </section>
 
 <section class="w sec">
@@ -103,6 +107,6 @@
 </div>
 <div class="fbot"><span>© 2026 Cuánto gasta</span><nav><a href="/quienes-somos">Quiénes somos</a><a href="/guias">Guías</a><a href="/#como-se-calcula">Cómo calculamos</a><a href="/aviso-legal">Aviso legal</a><a href="/privacidad">Privacidad</a><a href="/cookies">Cookies</a><a href="/afiliados">Publicidad</a><a href="#" onclick="window.googlefc=window.googlefc||{};googlefc.callbackQueue=googlefc.callbackQueue||[];googlefc.callbackQueue.push(googlefc.showRevocationMessage);return false">Configurar cookies</a></nav></div>
 </div></footer>
-<script src="/assets/app.js?v=2612251310"></script>
+<script src="/assets/app.js?v=2612271506"></script>
 </body>
 </html>
